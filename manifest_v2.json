@@ -1,0 +1,77 @@
+{
+  "item": {
+    "id": "com.andred.dancingline",
+    "restype": "quick_app",
+    "name": "跳舞的线",
+    "description": "把《跳舞的线》戴上手腕，看线条一路向前，轻点屏幕就能让它转向。沿着黑白琴键穿行，绕过沙滩上的遮阳伞，再一头扎进霓虹闪烁的电玩世界。\n\n春天、钢琴、Faded 新手版、时光、心动、沙滩、武士、三周年和电玩，9张地图共1952次转向。关卡参照原版路线与转向时机设计，保留了立体折线、连续急弯和收集钻石与皇冠的玩法。10款皮肤全部开放。披上魔法披风，踩上筋斗云，或是换上毛笔，让每一次转弯都留下一道墨迹。\n\n游戏适配小米手环和 REDMI 手表共7款设备，以稳定运行在每秒25帧为目标，优化线条衔接和镜头移动，减少连续转向时的掉帧与抖动。全程离线，无广告、无内购，支持暂停和继续，最佳成绩自动保存在本地。\n\n第一次玩，可以跟着虚线熟悉路线。等你记住每一个转弯的时机，就关掉指引线，试试一局收齐10颗钻石和3顶皇冠！\nQQ交流群：1062431776",
+    "preview": [
+      "media/1000042189.gif",
+      "media/1000042190.gif",
+      "media/1000042191.gif",
+      "media/1000042192.gif",
+      "media/1000042199.webp"
+    ],
+    "icon": "media/1000042187.png",
+    "cover": "media/1000042196.webp",
+    "author": [
+      {
+        "name": "Andred",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/跳舞的线_RedmiWatch5_6_1.0.0.rpk",
+      "versionCode": 10000
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/跳舞的线_RedmiWatch5_6_1.0.0.rpk",
+      "versionCode": 10000
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/跳舞的线_RedmiWatch5_6_1.0.0.rpk",
+      "versionCode": 10000
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/跳舞的线_MiBand10_11_1.0.0.rpk",
+      "versionCode": 10000
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/跳舞的线_MiBand10_11_1.0.0.rpk",
+      "versionCode": 10000
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/跳舞的线_MiBand9Pro_10Pro_1.0.0.rpk",
+      "versionCode": 10000
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/跳舞的线_MiBand10_11_1.0.0.rpk",
+      "versionCode": 10000
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/跳舞的线_MiBand10_11_1.0.0.rpk",
+      "versionCode": 10000
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/跳舞的线_MiBand9_1.0.0.rpk",
+      "versionCode": 10000
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/跳舞的线_MiBand9Pro_10Pro_1.0.0.rpk",
+      "versionCode": 10000
+    }
+  },
+  "ext": {}
+}
